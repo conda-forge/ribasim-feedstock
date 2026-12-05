@@ -1,14 +1,14 @@
 {% set python_min = "3.12" %}
 {% set name = "ribasim" %}
-{% set version = "2026.1.2" %}
+{% set version = "2026.2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: fcbe2da629c35412f295a402da0cbd507f1800020a6b7170ec522ebaff46f15a
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: ab6e633ceb4aca2b029b5b2079980b1e5b92c87088f08cb01c9fa8dca069f75e
 
 build:
   noarch: python
@@ -30,9 +30,9 @@ requirements:
     - pandas >=2.2
     - pandera >=0.25
     - pyarrow >=17.0
-    - pydantic >=2.0
-    - pyogrio >=0.8
-    - shapely >=2.0
+    - pydantic >=2.10
+    - pyogrio >=0.9
+    - shapely >=2.0.4
     - tomli >=2.0
     - tomli-w >=1.0
     - xarray >=2023.11
